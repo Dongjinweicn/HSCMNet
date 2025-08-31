@@ -92,4 +92,4 @@ To test the performance of HSCMnet on the MYOPS2020 dataset, please uncomment th
 ## Citation
 Waiting
 
-Don't hesitate to contact us via [Dongjinwecn@qq.com](), if you have any questions.
+Don't hesitate to contact us via [dongjinwecn@qq.com](), if you have any questions.
