@@ -69,7 +69,7 @@ To train HSCMnet, please uncomment the corresponding line in `demo.sh`, and run 
 
 
 ## How to test
-HSCMnet was tested on the public dataset from [MYOPS2020 challenge](https://zmiclab.github.io/zxh/0/myops20/) and two private multi-sequence CMR datasets (pA-CMR and pB-CMR datasets). The trained model weights can be downloaded in the [link](https://pan.baidu.com/s/1gYrRyIXtBBzUIhlTaGtbIg) (password:`gt81`)
+HSCMnet was tested on the public dataset from [MYOPS2020 challenge](https://zmiclab.github.io/zxh/0/myops20/) and two private multi-sequence CMR datasets (pA-CMR and pB-CMR datasets). The trained model weights can be downloaded in the [link1](https://pan.baidu.com/s/1gYrRyIXtBBzUIhlTaGtbIg) (password:`gt81`) or [link2](https://zenodo.org/records/18206832).
 
 We have provided the script of testing U-Net and HSCMnet in `demo.sh`. Please start testing these models as follows.
 

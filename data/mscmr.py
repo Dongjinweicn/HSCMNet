@@ -165,7 +165,7 @@ def make_transforms(image_set):
             # T.Rescale(),
             T.Todata(),
             T.RandomHorizontalFlip(),
-            # T.RandomRotate((0,360)),
+            T.RandomRotate((0,360)),
             # T.CenterRandomCrop([0.7,1]),
             # T.RandomResize([0.8,1.2]),
             T.PadOrCropToSize([196, 196]),
